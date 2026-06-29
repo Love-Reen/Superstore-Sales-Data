@@ -1,4 +1,4 @@
-# Tableau Dashboards - Cumulative Lab
+# Tableau Dashboards - Superstore Sales Data
 
 ## Introduction
 
