@@ -19,7 +19,7 @@ The final product should look like this:
     </center>
 </div>
 
-[Tableau Dashboard Link](https://public.tableau.com/views/learn-wb-24-DB/SuperStoreSalesDashboard?:language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link)
+[Tableau Dashboard Link]([https://public.tableau.com/views/learn-wb-24-DB/SuperStoreSalesDashboard?:language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard))
 
 
 ## Instructions
