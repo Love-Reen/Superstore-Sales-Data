@@ -19,7 +19,13 @@ The final product should look like this:
     </center>
 </div>
 
-[Tableau Dashboard Link]([https://public.tableau.com/views/learn-wb-24-DB/SuperStoreSalesDashboard?:language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard))
+An interactive Tableau dashboard analyzing sales, profit, and regional performance using the Superstore sample dataset.
+ 
+🔗 **Live Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard)
+ 
+[![Tableau](https://img.shields.io/badge/Tableau-View%20Live%20Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard)
+ 
+---
 
 
 ## Instructions
