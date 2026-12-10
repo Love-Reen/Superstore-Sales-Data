@@ -26,10 +26,23 @@ All three views are cross-filtered using Tableau's Actions panel, so selecting a
 - Selecting a **Regional Manager** filters by sub-category and quarter
 - Selecting a **Quarter** filters by manager and sub-category
 
+## 💡 Key insights
+
+Reproduced and checked in Python in [`notebooks/superstore_insights.ipynb`](notebooks/superstore_insights.ipynb):
+
+- **$2.30M sales and $286K profit (12.5% margin)** over 2014–2017
+- **Tables (−$17.7K), Bookcases (−$3.5K) and Supplies (−$1.2K) lose money.** Copiers, Phones and Accessories earn the most.
+- **The West (Anna Andreadi) and the East (Chuck Magee) bring in 61% of sales.** The Central region has the weakest margin (8%).
+- **Discounts above 20% turn order lines loss-making** (average −$78 to −$107 per line), and Tables and Bookcases are the most heavily discounted.
+- **Q4 brings in 38% of annual sales**, so the trend lines rise every autumn.
+
+![Profit by sub-category](images/profit_by_subcategory.png)
+
 ## 🛠️ Built With
 
 - Tableau Public
-- Superstore Sales sample dataset (Orders + People tables)
+- Superstore Sales sample dataset (Orders + People tables), included as [`data/superstore.xls`](data/superstore.xls)
+- Python (pandas, matplotlib) for the companion notebook
 
 ## 📁 Dataset
 
